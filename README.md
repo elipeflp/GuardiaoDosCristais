@@ -16,4 +16,8 @@ Baixe o arquivo [Build_GuardiaoDosCristais.zip](https://github.com/elipeflp/Guar
 
 ## Projeto Unity
 
-A build foi exportada com a Unity 6000.4.11f1. O código-fonte e os arquivos editáveis do projeto serão disponibilizados separadamente da build.
+O projeto editável está na branch `main`, nas pastas `Assets`, `Packages` e `ProjectSettings`.
+
+1. Clone o repositório ou baixe o ZIP da branch `main`.
+2. No Unity Hub, adicione a pasta que contém `Assets`, `Packages` e `ProjectSettings` e abra com a Unity `6000.4.11f1`.
+3. No painel Project, abra `Assets/Scenes/Fase_01.unity` e clique em **Play**. As cenas `Fase_02` e `Fase_03` estão na mesma pasta.
