@@ -12,7 +12,7 @@ Guardião dos Cristais é um projeto acadêmico de plataforma 2D feito na Unity,
 
 ## Executar no Windows
 
-Quando a build estiver disponível neste repositório, baixe o arquivo `Build_GuardiaoDosCristais.zip` e extraia todo o conteúdo em uma pasta. Nessa pasta, abra `GuardiaoDosCristais.exe`. Mantenha o executável junto da pasta `GuardiaoDosCristais_Data` e dos outros arquivos da build.
+Baixe o arquivo [Build_GuardiaoDosCristais.zip](https://github.com/elipeflp/GuardiaoDosCristais/releases/download/v0.1.0/Build_GuardiaoDosCristais.zip) e extraia todo o conteúdo em uma pasta. Nessa pasta, abra `GuardiaoDosCristais.exe`. Mantenha o executável junto da pasta `GuardiaoDosCristais_Data` e dos outros arquivos da build.
 
 ## Projeto Unity
 
